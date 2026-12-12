@@ -188,7 +188,6 @@ Retraining needs the public corpora; see [docs/REPRODUCING.md](docs/REPRODUCING.
 
 ---
 
-<<<<<<< HEAD
 ## Honest limitations
 
 - **Two model bundles ship, and they are not interchangeable.** The MATLAB
@@ -209,8 +208,6 @@ Retraining needs the public corpora; see [docs/REPRODUCING.md](docs/REPRODUCING.
   through a clinical trial, a regulator or a prospective deployment. The cost
   figures in the programme model are order-of-magnitude inputs.
 
-=======
->>>>>>> 8622d4f40b6f24e06d75bd367019e1f5fbf9d5de
 ## Data and licences
 
 The corpora are not redistributed; each requires accepting its own licence (see
